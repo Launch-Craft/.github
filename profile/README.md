@@ -13,7 +13,7 @@
   
   | Service | Timeline | Starting at |                                                                                                                                            
   |---|---|---|                                                   
-  | [Landing Pages](https://www.launchcraft.studio/services/landing-pages) | 1–2 weeks | $8,000 |                                                                                 
+  | [Landing Pages](https://www.launchcraft.studio/services/landing-pages) | 1–2 weeks | $800 |                                                                                 
   | [MVP Development](https://www.launchcraft.studio/services/mvp-development) | 4–6 weeks | $2,500 |                                                                             
   | [Mobile Apps](https://www.launchcraft.studio/services/mobile-apps) | 4–8 weeks | $3,000 |                                                                                     
   | [Web Applications](https://www.launchcraft.studio/services/web-applications) | 3–6 weeks | $2,000 |                                                                           
